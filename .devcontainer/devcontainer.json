@@ -1,8 +1,10 @@
 {
-  "name": "LaTeX thesis",
+  "name": "Bachelor's thesis",
   "build": {
-    "dockerfile": "Dockerfile"
+    "dockerfile": "Dockerfile" 
   },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/bachelors-thesis,type=bind",
+  "workspaceFolder": "/workspaces/bachelors-thesis",
   "remoteUser": "vscode",
   "customizations": {
     "vscode": {
@@ -43,5 +45,8 @@
         "latex-workshop.view.pdf.tab.editorGroup": "right"
       }
     }
-  }
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/.ssh/config,target=/home/vscode/.ssh/config,type=bind,readonly"
+  ]
 }

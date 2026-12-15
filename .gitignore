@@ -1,4 +1,7 @@
-build/*
+build/report/*
 !build/report/main.pdf
 
 .vscode/
+.aws/
+.agents/*
+.codex/*
