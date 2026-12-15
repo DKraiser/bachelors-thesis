@@ -1,0 +1,619 @@
+\documentclass[14pt,a4paper,oneside]{book}
+
+% Encoding and language
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[table]{xcolor}
+\usepackage{svg}
+
+
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\usepackage{threeparttable}
+
+\usepackage{longtable}
+\usepackage{xurl}     
+\usepackage{geometry} 
+\usepackage{colortbl}
+
+% Define a custom dark box for commands/code
+\newtcolorbox{codebox}{
+    colback=black!85,      % Dark background (85% black)
+    coltext=white,         % White text
+    colframe=black!85,     % Frame color
+    boxsep=5pt,
+    arc=4pt,
+    left=6pt, right=6pt, top=6pt, bottom=6pt,
+    fontupper=\ttfamily\small % Typewriter font
+}
+
+% Typography and layout
+\usepackage{microtype} % Helps fix badness issues automatically
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{subcaption}
+\geometry{
+    a4paper,
+    left=3cm,
+    right=2.5cm,
+    top=3cm,
+    bottom=2.5cm
+}
+
+\usepackage[backend=biber,style=iso-numeric]{biblatex}
+\addbibresource{references.bib}
+
+% Font
+\usepackage{lmodern} % More modern font than Computer Modern
+
+% Header and footer
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{15pt}
+
+% Formatting tools
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{graphicx}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{url, hyperref}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{pdfpages}
+
+% Spacing
+\onehalfspacing
+
+% Chapter formatting
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}{}{20pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{-20pt}{30pt}
+
+\titleformat{name=\chapter,numberless}[block]
+  {\normalfont\huge\bfseries\centering}{}{0pt}{\Huge}
+
+% Section and subsection formatting
+\titleformat{\section}
+  {\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titlespacing*{\section}{0pt}{3ex plus 1ex minus .2ex}{2ex plus .2ex}
+
+\titleformat{\subsection}
+  {\normalfont\large\bfseries}{\thesubsection}{1em}{}
+\titlespacing*{\subsection}{0pt}{2.5ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+
+% Table of contents config
+\renewcommand{\cftchappresnum}{}
+\renewcommand{\cftchapaftersnum}{}
+
+% Fix paragraph spacing to avoid underfull hbox
+\setlength{\parskip}{0.5em} % adds space between paragraphs
+\setlength{\parindent}{1.5em} % indent first line
+
+% Better justification handling
+\microtypesetup{protrusion=true, expansion=true}
+
+% If needed in Scientific Part:
+\usepackage{caption} % for better control of captions
+\usepackage{float} % for precise figure placement
+\usepackage{subfiles} % to split document into many subfiles
+\input{constants.tex}
+
+\renewcommand{\bibname}{References} 
+
+
+% (Chapter)
+\titleformat{\chapter}
+  {\normalfont\Huge\bfseries\raggedright} % size and style
+  {\thechapter\quad}                      % Chapter number (e.g., "1")
+  {0pt}                                   % Distance between number and heading
+  {}                                      % Additional formatting before the heading
+
+%  (Section)
+\titleformat{\section}
+  {\normalfont\LARGE\bfseries\raggedright}
+  {\thesection\quad}
+  {0pt}
+  {}
+
+%  (Subsection)
+\titleformat{\subsection}
+  {\normalfont\Large\bfseries\raggedright}
+  {\thesubsection\quad}
+  {0pt}
+  {}
+
+
+
+
+  
+\begin{document}
+
+% Title page
+\begin{titlepage}
+    \centering
+    
+    {\Large \universityName}\\[0.5cm]
+    {\Large \facultName}\\[1cm]
+    
+    {\large \evidencenumber}\\[2cm]
+    
+    {\large \authorname}\\[0.5cm]
+    
+    {\LARGE \textbf{\thesistitle}}\\[1cm]
+    
+    {\large Bachelor's Thesis}\\[10cm]
+    
+    \vfill
+    
+    \begin{flushleft}
+    \begin{tabular}{ll}
+    Supervisor: & \supervisor \\
+    \ifx\additionalsupervisor\empty\else
+    Additional supervisor: & \additionalsupervisor \\
+    \fi
+    \end{tabular}
+    \end{flushleft}
+    
+    
+    \vspace{2cm}
+    \hfill {\large \submissiondate}
+    
+    \vfill
+    
+\end{titlepage}
+\newpage
+\thispagestyle{empty}
+\mbox{}
+\newpage
+
+%\centering
+\begin{center}
+    
+
+\vspace*{1cm}
+{\Large \universityName}\\[0.5cm]
+{\Large \facultName}\\[1cm]
+
+{\large \evidencenumber}\\[2cm]
+
+{\large \authorname}\\[0.5cm]
+
+{\LARGE \textbf{\thesistitle}}\\[1cm]
+
+{\large Bachelor's Thesis}\\[1cm]
+\end{center}
+\vfill
+
+\begin{flushleft}
+\begin{tabular}{ll}
+Study programme: & \studyprogram \\
+Study field: & \studyfield \\
+Workplace: & \workplace \\
+Supervisor: & \supervisor \\
+\ifx\additionalsupervisor\empty\else
+Additional supervisor: & \additionalsupervisor \\
+\fi
+\end{tabular}
+\end{flushleft}
+
+\vfill
+
+    
+\vspace{2cm}
+\hfill {\large \submissiondate}
+
+\newpage
+\thispagestyle{empty}
+\mbox{}
+
+% Assignment page (to be replaced with official assignment)
+\newpage
+\thispagestyle{empty}
+\begin{center}
+    \vspace*{3cm}
+    {\Large \textbf{ASSIGNMENT}}\\[2cm]
+    
+V oblasti compliance a prevencie finančných zločinov zohráva analýza mediálnych zdrojov (tzv. adverse media screening) dôležitú úlohu pri identifikácii reputačných a regulačných rizík. Samotná prítomnosť negatívnej informácie v médiách však nemusí vždy znamenať relevantné riziko, keďže jednotlivé zdroje sa výrazne líšia z hľadiska dôveryhodnosti, kvality obsahu, redakčných štandardov a miery šírenia neoverených alebo manipulatívnych informácií.
+
+Analyzujte existujúce prístupy k hodnoteniu dôveryhodnosti mediálnych zdrojov a článkov, vrátane indikátorov ako reputácia média, transparentnosť autorstva, konzistentnosť obsahu, prítomnosť overiteľných zdrojov, šírenie dezinformácií a znaky synteticky generovaného obsahu. Preskúmajte aj techniky využívajúce spracovanie prirodzeného jazyka (NLP), strojové učenie a heuristické pravidlá na identifikáciu nízkokvalitného alebo nedôveryhodného obsahu. Na základe vykonanej analýzy navrhnite model hodnotenia dôveryhodnosti, ktorý bude schopný: priradiť skóre dôveryhodnosti jednotlivým mediálnym zdrojom; vyhodnotiť kvalitu a spoľahlivosť konkrétnych článkov; identifikovať potenciálne rizikové znaky (napr. clickbait, absencia zdrojov, extrémny jazyk, duplicita obsahu); rozlišovať medzi primárnymi a sekundárnymi (preberanými) zdrojmi informácií. Implementujte prototyp systému, ktorý bude schopný automaticky spracovať mediálne články, extrahovať relevantné metadáta a vypočítať skóre dôveryhodnosti pre zdroj aj samotný článok. Súčasťou riešenia bude návrh dátového modelu a integrácia výsledkov do existujúcej štruktúry údajov. Overte funkčnosť riešenia na vybranom datasete mediálnych článkov a vyhodnoťte jeho prínos z pohľadu schopnosti rozlišovať medzi dôveryhodnými a nedôveryhodnými zdrojmi, ako aj jeho využiteľnosť v procese compliance screeningu. Diskutujte obmedzenia navrhnutého prístupu a venujte sa etickým a regulačným aspektom hodnotenia mediálneho obsahu.
+    
+\end{center}
+
+% Empty page after assignment
+\newpage
+\thispagestyle{empty}
+\mbox{}
+
+% Declaration page
+\newpage
+\thispagestyle{empty}
+\vspace*{15cm}
+
+
+I declare that I have prepared this work independently, based on consultations with supervisor and using the referenced literature and materials. I commit to indicating any use of artificial intelligence tools.
+
+\vspace{3cm}
+
+In \city, \rule{3cm}{0.4pt} \hfill \rule{4cm}{0.4pt}\\
+\phantom{In [City], }date \hfill signature\\[0.5cm]
+\hfill \authorname
+
+% Empty page after declaration
+\newpage
+\thispagestyle{empty}
+\mbox{}
+
+% English annotation
+\newpage
+\thispagestyle{empty}
+
+\begin{flushleft}
+{\large \textbf{Annotation}}\\[0.25cm]
+
+\universityName\\
+\facultName\\[0.5cm]
+
+Degree course: \studyprogram\\
+Author: \authorname\\
+Bachelor's Thesis: \thesistitle\\
+Supervisor: \supervisor\\
+\submissiondate\\[1cm]
+\end{flushleft}
+
+[Write your English annotation here - describe the problem, methodology, main results, and conclusions in approximately 150-200 words]
+
+\newpage
+\thispagestyle{empty}
+\mbox{}
+
+% Slovak annotation (if applicable)
+\newpage
+\thispagestyle{empty}
+
+\begin{flushleft}
+{\large \textbf{Anotácia}}\\[0.25cm]
+
+\universityName\\
+\facultName\\[0.5cm]
+
+
+Study programme: \studyprogram\\
+Author: \authorname\\
+Bachelor's thesis: \thesistitle\\
+Supervisor: \supervisor\\
+\ifx\additionalsupervisor\empty\else
+Additional supervisor: \additionalsupervisor\\
+\fi
+\submissiondate\\[1cm]
+\end{flushleft}
+
+[Write your annotation in the local language here - describe the problem, methodology, main results, and conclusions in approximately 150-200 words]
+
+\textbf{Note:} The annotation must contain all parts mentioned in the bachelor's thesis guidelines. Maximum length is 1 A4 page (header + approximately 150–200 words) and should provide a brief characterization of the bachelor's project assignment, but primarily the results of the bachelor's project.
+
+\newpage
+\thispagestyle{empty}
+\mbox{}
+
+% Table of contents
+\newpage
+\pagenumbering{roman}
+\setcounter{page}{11} % Adjust based on your front matter pages
+\tableofcontents
+
+% Optional lists (comment if unneeded)
+ \newpage
+ \pagestyle{plain}
+ \listoffigures
+    
+ \newpage
+ \thispagestyle{empty}
+ \mbox{}
+
+ \newpage
+ \listoftables
+
+ \newpage
+ \thispagestyle{empty}
+ \mbox{}
+
+
+\newpage
+\chapter*{List of Abbreviations Used}
+    \textbf{STU} - Slovak University of Technology \\
+    
+ \newpage
+ \thispagestyle{empty}
+ \mbox{}
+
+ 
+% Main content starts here
+\newpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% Technical Abstract (1 point)
+\chapter*{Technical~Abstract}
+\addcontentsline{toc}{chapter}{Technical Abstract}
+% Technical abstract is a concise summary of the work, typically around 250 words.
+% It can be either structured (e.g., including sections such as purpose, methods, 
+% results, and conclusion) or unstructured. The goal is for the student to learn 
+% how to create a concise technical summary of their work.
+% Maximum: 0,5 page
+
+[Write your technical abstract here - approximately 250 words covering purpose, methods, results, and conclusions in technical language for expert audience]
+
+% Lay Summary (1 point)
+\chapter*{Lay~Summary}
+\addcontentsline{toc}{chapter}{Lay Summary}
+% A lay summary is a brief explanation of a research paper written in simple, 
+% non-technical language. Its purpose is to show student's fluency in communicative 
+% skills to a general audience in a concise manner. Lay summary should have up to 
+% 250 words and is unstructured.
+% Maximum: 0,5 page
+
+[Write your lay summary here - up to 250 words in simple, non-technical language that any educated person could understand, explaining what you did and why it matters]
+
+% Introduction (2 points)
+\chapter{Introduction}
+% Students should outline the problem domain, highlighting its current challenges 
+% and guiding principles, and discuss the interdisciplinary aspects involved.
+% Maximum: 0,5 page
+\subfile{chapters/1. Introduction.tex}
+
+\chapter{Problem Statement and Solution } % (35 points total)
+\subfile{chapters/2. Problem Statement And Solution/document.tex}
+
+% Conclusions (5 points)
+\chapter{Conclusions}
+% Students should summarize key aspects of their work, considering engineering 
+% and societal impact.
+% Range: 2 pages
+
+[Summarize key aspects of your work including:
+- Main achievements and contributions to the field
+- Technical innovations and improvements
+- Engineering impact and practical applications
+- Societal impact and broader implications
+- Lessons learned during the project
+- Challenges overcome and solutions developed
+- Future work possibilities and research directions
+- Personal and professional growth through the project]
+
+% Resume (ONLY IF YOU choose English thesis)
+\phantomsection
+\chapter*{Resume}
+\addcontentsline{toc}{chapter}{Resume}
+\vspace{2em}
+Každá práca odovzdaná v anglickom jazyku musí obsahovať resumé v slovenskom jazyku v rozsahu spravidla 10 percent rozsahu záverečnej práce. Resumé je v práci uvedené ako posledná časť dokumentu.
+
+
+
+
+% Bibliography part
+\phantomsection
+\printbibliography[title={References}]
+\addcontentsline{toc}{chapter}{References}
+
+
+
+\newpage
+\thispagestyle{empty}
+\mbox{}
+
+
+
+% Scientific Part (50 points): 3500 words, up to 7 figures, one of two common layouts (abstract, lay abstract, introduction, results,
+% discussion, methods, supplementary material and data) or (abstract, lay abstract, introduction, methods, results, discussion, supplementary
+% material and data). 
+% Students are expected to demonstrate their ability to communicate complex problem solutions effectively to a technical audience. The use of AI-generated content is not allowed in this part.
+
+\renewcommand{\thesection}{\Roman{section}}
+\titleformat{\section}
+  {\large\bfseries\spaceskip=0.5em}
+  {\thesection}
+  {1em}
+  {}
+  
+\titlespacing{\section}
+  {0pt}       
+  {0pt}
+  {0pt}
+
+\renewcommand{\thesubsection}{\Roman{subsection}}
+\titleformat{\subsection}
+  {\normalfont\bfseries\spaceskip=0.5em}
+  {\thesubsection}
+  {1em}
+  {}
+  
+\titlespacing{\subsection}
+  {0pt}       
+  {5pt}
+  {0pt}
+
+
+\renewcommand{\thesubsubsection}{\Roman{subsubsection}}
+\titleformat{\subsubsection}
+  {\small\bfseries\spaceskip=0.5em}
+  {\thesubsection}
+  {1em}
+  {}
+  
+\titlespacing{\subsubsection}
+  {0pt}       
+  {5pt}
+  {0pt}
+
+\setlength{\intextsep}{4pt}
+
+
+\centering
+\chapter*{\thesistitle}
+\addcontentsline{toc}{chapter}{Scientific Part}
+\authorname\\
+\facultName\\
+\universityName\\
+\city, Slovakia\\
+\authoremail\\
+\raggedright
+\thispagestyle{empty}
+
+
+% Scientific Part (50 points): 3500 words, up to 7 figures, one of two common layouts (abstract, lay abstract, introduction, results,
+% discussion, methods, supplementary material and data) or (abstract, lay abstract, introduction, methods, results, discussion, supplementary
+% material and data).
+% Students are expected to demonstrate their ability to communicate complex problem solutions effectively to a technical audience. The use of AI-generated content is not allowed in this part.
+
+% Two-column format with smaller font
+\begin{multicols}{2}
+\footnotesize % Smaller but readable font
+
+% Abstract
+\phantomsection
+\section*{Abstract}
+\addcontentsline{toc}{section}{Abstract}
+[Write a technical abstract for the scientific part - approximately 150-200 words summarizing the scientific contribution, methodology, key results, and implications]
+
+% Introduction
+\setcounter{section}{0}
+\section{Introduction}
+[Provide scientific background, research questions, hypotheses, and objectives. Set the context for the technical work and explain the scientific significance]
+Example cite \cite{ww1939} and \cite{ww1914}
+
+% Related Work
+\section{Related Work}
+[Review relevant scientific literature, compare existing approaches, identify gaps, and position your work within the current research landscape]
+
+% Methods
+\section{Methods}
+[Describe your scientific methodology in detail - experimental design, data collection procedures, analysis techniques, tools used, statistical approaches, validation methods]
+
+% Software Architecture
+\section{Software Architecture}
+[If applicable, describe the technical architecture of your solution - system design, components, algorithms, data structures, performance considerations]
+
+% Results
+\section{Results}
+[Present your findings with appropriate figures, tables, and statistical analysis. Focus on factual presentation of results without interpretation]
+
+% Discussion
+\section{Discussion}
+[Interpret your results, discuss implications, compare with existing work, address limitations, and explain the significance of your findings]
+
+% Conclusion
+\section{Conclusion}
+[Summarize main scientific contributions, practical implications, and suggest future research directions]
+
+% References
+\defbibheading{subbibliography}[\bibname]{%
+\section*{#1}
+}
+
+\begingroup
+\footnotesize
+\printbibliography[
+  title={References},
+  heading=subbibliography
+]
+\endgroup
+
+\addcontentsline{toc}{section}{References}
+
+\end{multicols}
+
+
+
+\newpage
+\chapter*{Use of AI}
+Here add you use of AI with format like: \\
+
+
+
+\textbf{Company: Model. What?} \\
+Example:
+OpenAI: ChatGPT-5. Assistance with document styling. 
+
+
+
+
+
+
+% Appendices
+\newpage
+\appendix
+\renewcommand{\thepage}{A-\arabic{page}}
+\setcounter{page}{1}
+
+\chapter{Supplementary Material}
+% Include any supplementary materials as required
+% This may include:
+% - Additional figures and tables
+% - Code listings
+% - Detailed experimental data
+% - User manuals
+% - Installation guides
+% - Technical specifications
+% - Extended results
+
+Attention: This section must be in your thesis
+
+[Include supplementary materials here such as:
+- Extended experimental results
+- Additional technical diagrams
+- Complete code listings
+- User documentation
+- Installation and setup guides
+- Technical specifications
+- Raw data tables]
+
+
+
+% Additional appendices as needed can be added like:
+\chapter{Technical Documentation}
+[Additional technical documentation, API references, configuration files, etc.]
+\renewcommand{\thepage}{B-\arabic{page}}
+\setcounter{page}{1}
+
+
+
+
+\chapter{User Guide}
+[If applicable, include user guides, installation instructions, or operation manuals]
+\renewcommand{\thepage}{C-\arabic{page}}
+\setcounter{page}{1}
+
+
+
+
+\chapter{Work plan}
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{|c|p{10cm}|}
+        \hline
+        \textbf{Week} & \textbf{Planned activities} \\ \hline
+        1 & Step description \\ \hline
+        2 & .... \\ \hline
+    \end{tabular}
+    \caption{Work plan for the project}
+    \label{tab:work-plan}
+\end{table}
+
+Comments here!
+
+\renewcommand{\thepage}{D-\arabic{page}}
+\setcounter{page}{1}
+
+
+
+\chapter{Content of the Electronic Media}
+\renewcommand{\thepage}{E-\arabic{page}}
+\setcounter{page}{1}
+
+
+\end{document}

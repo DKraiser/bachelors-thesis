@@ -1,0 +1,47 @@
+{
+  "name": "LaTeX thesis",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "James-Yu.latex-workshop",
+        "streetsidesoftware.code-spell-checker",
+        "streetsidesoftware.code-spell-checker-slovak",
+        "openai.chatgpt"
+      ],
+      "settings": {
+        "cSpell.language": "en,sk",
+        "latex-workshop.latex.autoBuild.run": "onSave",
+        "latex-workshop.latex.outDir": "/workspaces/bachelors-thesis/build/report",
+        "latex-workshop.latex.recipe.default": "first",
+        "latex-workshop.latex.recipes": [
+          {
+            "name": "latexmk (pdfLaTeX + Biber)",
+            "tools": ["latexmk-thesis"]
+          }
+        ],
+        "latex-workshop.latex.tools": [
+          {
+            "name": "latexmk-thesis",
+            "command": "latexmk",
+            "cwd": "%DIR%",
+            "args": [
+              "-pdf",
+              "-synctex=1",
+              "-interaction=nonstopmode",
+              "-file-line-error",
+              "-halt-on-error",
+              "-outdir=%OUTDIR%",
+              "%DOC%"
+            ]
+          }
+        ],
+        "latex-workshop.view.pdf.viewer": "tab",
+        "latex-workshop.view.pdf.tab.editorGroup": "right"
+      }
+    }
+  }
+}
