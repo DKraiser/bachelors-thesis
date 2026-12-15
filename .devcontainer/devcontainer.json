@@ -48,5 +48,6 @@
   },
   "mounts": [
     "source=${localEnv:HOME}/.ssh/config,target=/home/vscode/.ssh/config,type=bind,readonly"
-  ]
+  ],
+  "runArgs": ["--name", "thesis-editor"]
 }
