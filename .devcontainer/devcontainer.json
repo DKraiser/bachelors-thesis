@@ -49,6 +49,8 @@
   },
   "mounts": [
     "source=${localEnv:HOME}/.ssh/config,target=/home/vscode/.ssh/config,type=bind,readonly",
+    "source=${localEnv:HOME}/.ssh/id_ed25519,target=/home/vscode/.ssh/id_ed25519,type=bind,readonly",
+    "source=${localEnv:HOME}/.ssh/known_hosts,target=/home/vscode/.ssh/known_hosts,type=bind,readonly",
     "source=${localWorkspaceFolder}/mnt/codex,target=/home/vscode/.codex,type=bind"
   ],
   "runArgs": [
