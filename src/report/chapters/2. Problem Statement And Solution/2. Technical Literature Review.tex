@@ -6,25 +6,20 @@
 
 \begin{document}
 
-% Technical Literature Review (5 points)
 \section{Technical~Literature~Review}
-% Has this problem been tackled by other people / in other domains? Select and 
-% evaluate technical literature and summarize most appropriate solutions, compare 
-% their strengths and limitations.
-% Range: 1-1.5 pages
 
-This section should provide:
-\begin{itemize}
-    \item An overview of the current state of solving the given problem known from studied literature (not only information from lectures, textbooks, and catalogs)
-    \item Comparison of similar solutions, their categorization with characteristic attributes, etc., according to the nature of the bachelor's project
-    \item Evaluation of existing solutions with their strengths and limitations
-\end{itemize}
+An adverse media alert gives a reviewer a lead about a customer or counterparty. The Wolfsberg Group recommends assessing editorial oversight, local coverage, attribution and corroboration when choosing sources. It also distinguishes allegations from investigations, charges and convictions, and notes that searches in the original language and in translation can differ in the number and quality of results \cite[FAQs~5, 12, 14 and 18]{WOLFSBERG2022}. A report can reliably establish that an investigation was opened while the underlying allegation remains unverified.
 
-[Expand with detailed literature review covering:
-- Current state of the art in your problem domain
-- Existing solutions and approaches
-- Comparison of different methods
-- Strengths and limitations of each approach
-- Gaps in current solutions that your work addresses]
+Sigma360 uses natural language processing to link articles to named entities and categorize them by risk type and topic. It ranks events by materiality and summarizes related reports for analyst review \cite{sigma360AMS}. ComplyAdvantage matches entities against a curated collection that includes local and national reporting, court judgments and government websites. The provider reports processing news in its original language. Its admission criteria require outlets to publish original material and exclude those found to spread false information \cite{complyAdvantageNNS}. The published material concerns screening performance, with no claim-level verification results or comparable performance by language. Grouping related coverage reduces repeated alerts. Whether two reports corroborate each other depends on where their information originated.
+
+InFact addresses the knowledge-based dimension of Section~2.1. Given a claim, it generates verification questions and searches a fixed collection of web documents supplied for the AVeriTeC benchmark. It returns a verdict, answers tied to evidence URLs and a short justification. The GPT-4o version scored 63\% on the AVeriTeC test set. The metric counts a prediction as correct when both the verdict and the evidence meet the benchmark criteria. The collection already included the reference evidence. The authors found errors involving unreliable sources as well as confusion between refuted and unsupported claims \cite{rothermel-etal-2024-infact}. ExFaKT provides a complementary approach for claims expressible as a subject, relation and object. It uses Horn rules to rewrite a candidate fact into simpler statements and returns an evidence trace from a knowledge graph and text. Combining rules, graph facts and text improved recall in the YAGO and DBpedia experiments, with a precision cost in the latter. Its applicability to media claims depends on whether the entities and relations can be represented and the relevant rules are available \cite{exfakt2019}.
+
+DeClarE combines externally retrieved reporting with learned representations of the sources and uses attention to weight passages relevant to the claim. The model outputs a credibility prediction and can highlight words with high attention weights. It beat text-only baselines on Snopes and PolitiFact, although the distant-supervision baseline scored higher on Snopes \cite{popat-etal-2018-declare}. The evaluation supports using external reporting. A high attention weight identifies text the model emphasized. Establishing where the underlying information came from requires further evidence. For news claims, OPEND retrieves documents from the open web, filters them and uses a language model to weigh evidence credibility and opposing stances. Its authors report higher classification scores than eight baselines on PolitiFact and Snopes. The output includes a binary judgment and a generated rationale \cite{WU2027105085}.
+
+Potthast et al.\ trained random forests on article features such as readability, character sequences and quotation frequency. Their corpus contained 1,627 articles from nine political publishers, with publishers held out across folds. They reported an F1 score of 0.78 for the hyperpartisan class and 0.46 for the fake-news class in a separate experiment that included articles mixing true and false information \cite{potthast-etal-2018-stylometric}. SemEval-2020 Task 11 evaluated whether systems could locate propagandistic spans in news articles and assign one of 14 technique labels to a supplied span. The strongest submissions used pretrained transformer models and ensembles \cite{da-san-martino-etal-2020-semeval}. Schuster et al.\ compared human and machine writing with a separate test on automatically extended or edited articles. Their detector was better at recognizing generated text than at identifying which passages introduced falsehoods \cite{Shuster2020}. These results give the style dimension a role in triage. A loaded phrase can direct a reviewer to a passage whose claims still require evidence.
+
+At the publisher level, Baly et al.\ combined article samples with Wikipedia, Twitter, URL and traffic features to predict low, mixed or high factuality. Their evaluation on 1,066 outlets yielded 59.91\% macro-F1 against labels from Media Bias/Fact Check \cite{baly-etal-2018-predicting}. This measures agreement with an outlet-level rating. NewsGuard uses manual review. Its journalists score news websites against nine weighted criteria, including corrections, sourcing and disclosure of ownership and authorship. They publish a score from 0 to 100 and a written explanation of the rating \cite{newsguard-rating-process-criteria}. These ratings provide publisher context. A sparsely documented outlet may have few usable metadata signals, and an outlet rating provides little information about whether a particular story is current or within the publisher's usual area of coverage.
+
+X-Fact tested multilingual models on short claims labeled by fact-checkers in 25 languages. Its model combining search snippets with metadata scored 41.9\% macro-F1 on the in-domain test set and 16.0\% on languages unseen during training. Slovak was outside the benchmark \cite{gupta-srikumar-2021-x}. For Carbonara, the outstanding question is how well separate, explainable credibility assessments of articles and publishers work on adverse media across languages. Claim verdicts describe available evidence, style flags describe presentation, and metadata helps put the outlet and publication date in context. The reference-based dimension asks whether the article's own citations can be traced to their sources and whether those sources support the claims attributed to them. Several articles can repeat a single source, and an unverified claim may remain material to an analyst even when independent corroboration is unavailable.
 
 \end{document}
