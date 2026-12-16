@@ -5,3 +5,5 @@ build/report/*
 .aws/
 .agents/*
 .codex/*
+
+mnt/codex/*

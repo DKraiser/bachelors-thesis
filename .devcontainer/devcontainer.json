@@ -5,6 +5,7 @@
   },
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/bachelors-thesis,type=bind",
   "workspaceFolder": "/workspaces/bachelors-thesis",
+  "initializeCommand": ["mkdir", "-p", "${localWorkspaceFolder}/mnt/codex"],
   "remoteUser": "vscode",
   "customizations": {
     "vscode": {
@@ -47,7 +48,17 @@
     }
   },
   "mounts": [
-    "source=${localEnv:HOME}/.ssh/config,target=/home/vscode/.ssh/config,type=bind,readonly"
+    "source=${localEnv:HOME}/.ssh/config,target=/home/vscode/.ssh/config,type=bind,readonly",
+    "source=${localWorkspaceFolder}/mnt/codex,target=/home/vscode/.codex,type=bind"
   ],
-  "runArgs": ["--name", "thesis-editor"]
+  "runArgs": [
+    "--name", "thesis-editor", 
+    "--cap-add=SYS_ADMIN",
+    "--cap-add=SYS_CHROOT",
+    "--cap-add=SETUID",
+    "--cap-add=SETGID",
+    "--cap-add=SYS_PTRACE",
+    "--security-opt=seccomp=unconfined",
+    "--security-opt=apparmor=unconfined"
+  ]
 }
