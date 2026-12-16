@@ -1,197 +1,256 @@
-@misc{sigma360AMS,
-  title        = "Sigma360 official web page",
-  author       = "Sigma Ratings, Inc.",
-  howpublished = "\url{https://www.sigma360.com/solutions/adverse-media-screening/}",
-  note         = "Accessed: 2026-12-14"
-}
-
 @misc{complyAdvantageNNS,
-  title        = "Comply Advantage official web page",
-  author       = "IVXS UK Limited trading",
-  howpublished = "\url{https://complyadvantage.com/fincrime-risk-intelligence/negative-news-screening-tool/}",
-  note         = "Accessed: 2026-12-14"
-}
-
-@article{Guo2022,
-    author = {Guo, Zhijiang and Schlichtkrull, Michael and Vlachos, Andreas},
-    title = {A Survey on Automated Fact-Checking},
-    journal = {Transactions of the Association for Computational Linguistics},
-    volume = {10},
-    pages = {178-206},
-    year = {2022},
-    month = {02},
-    abstract = {Fact-checking has become increasingly important due to the speed with which both
-                    information and misinformation can spread in the modern media ecosystem.
-                    Therefore, researchers have been exploring how fact-checking can be automated,
-                    using techniques based on natural language processing, machine learning,
-                    knowledge representation, and databases to automatically predict the veracity of
-                    claims. In this paper, we survey automated fact-checking stemming from natural
-                    language processing, and discuss its connections to related tasks and
-                    disciplines. In this process, we present an overview of existing datasets and
-                    models, aiming to unify the various definitions given and identify common
-                    concepts. Finally, we highlight challenges for future research.},
-    issn = {2307-387X},
-    doi = {10.1162/tacl_a_00454},
-    url = {https://doi.org/10.1162/tacl_a_00454},
-    eprint = {https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00454/1987018/tacl_a_00454.pdf},
+  title        = {Comply Advantage official web page},
+  author       = {IVXS UK Limited trading},
+  howpublished = {\url{https://complyadvantage.com/fincrime-risk-intelligence/negative-news-screening-tool/}},
+  note         = {Accessed: 2026-12-14}
 }
 
 @inproceedings{da-san-martino-etal-2020-semeval,
-    title = "{S}em{E}val-2020 Task 11: Detection of Propaganda Techniques in News Articles",
-    author = "Da San Martino, Giovanni  and
-      Barr{\'o}n-Cede{\~n}o, Alberto  and
-      Wachsmuth, Henning  and
-      Petrov, Rostislav  and
-      Nakov, Preslav",
-    editor = "Herbelot, Aurelie  and
-      Zhu, Xiaodan  and
-      Palmer, Alexis  and
-      Schneider, Nathan  and
-      May, Jonathan  and
-      Shutova, Ekaterina",
-    booktitle = "Proceedings of the Fourteenth Workshop on Semantic Evaluation",
-    month = dec,
-    year = "2020",
-    address = "Barcelona (online)",
-    publisher = "International Committee for Computational Linguistics",
-    url = "https://aclanthology.org/2020.semeval-1.186/",
-    doi = "10.18653/v1/2020.semeval-1.186",
-    pages = "1377--1414",
-    abstract = "We present the results and the main findings of SemEval-2020 Task 11 on Detection of Propaganda Techniques in News Articles. The task featured two subtasks. Subtask SI is about Span Identification: given a plain-text document, spot the specific text fragments containing propaganda. Subtask TC is about Technique Classification: given a specific text fragment, in the context of a full document, determine the propaganda technique it uses, choosing from an inventory of 14 possible propaganda techniques. The task attracted a large number of participants: 250 teams signed up to participate and 44 made a submission on the test set. In this paper, we present the task, analyze the results, and discuss the system submissions and the methods they used. For both subtasks, the best systems used pre-trained Transformers and ensembles."
-}
-
-@article{Shuster2020,
-    author = {Schuster, Tal and Schuster, Roei and Shah, Darsh
-                        J. and Barzilay, Regina},
-    title = {The Limitations of Stylometry for Detecting Machine-Generated Fake
-                    News},
-    journal = {Computational Linguistics},
-    volume = {46},
-    number = {2},
-    pages = {499-510},
-    year = {2020},
-    month = {06},
-    abstract = {Recent developments in neural language models (LMs) have raised concerns about
-                    their potential misuse for automatically spreading misinformation. In light of
-                    these concerns, several studies have proposed to detect machine-generated fake
-                    news by capturing their stylistic differences from human-written text. These
-                    approaches, broadly termed stylometry, have found success in source attribution
-                    and misinformation detection in human-written texts. However, in this work, we
-                    show that stylometry is limited against machine-generated misinformation.
-                    Whereas humans speak differently when trying to deceive, LMs generate
-                    stylistically consistent text, regardless of underlying motive. Thus, though
-                    stylometry can successfully prevent impersonation by identifying text
-                    provenance, it fails to distinguish legitimate LM applications from those that
-                    introduce false information. We create two benchmarks demonstrating the
-                    stylistic similarity between malicious and legitimate uses of LMs, utilized in
-                    auto-completion and editing-assistance settings.1 Our findings highlight the need for non-stylometry
-                    approaches in detecting machine-generated misinformation, and open up the
-                    discussion on the desired evaluation benchmarks.},
-    issn = {0891-2017},
-    doi = {10.1162/coli_a_00380},
-    url = {https://doi.org/10.1162/coli_a_00380},
-    eprint = {https://direct.mit.edu/coli/article-pdf/46/2/499/1847559/coli_a_00380.pdf},
-}
-
-@inproceedings{potthast-etal-2018-stylometric,
-    title = "A Stylometric Inquiry into Hyperpartisan and Fake News",
-    author = "Potthast, Martin  and
-      Kiesel, Johannes  and
-      Reinartz, Kevin  and
-      Bevendorff, Janek  and
-      Stein, Benno",
-    editor = "Gurevych, Iryna  and
-      Miyao, Yusuke",
-    booktitle = "Proceedings of the 56th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
-    month = jul,
-    year = "2018",
-    address = "Melbourne, Australia",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/P18-1022/",
-    doi = "10.18653/v1/P18-1022",
-    pages = "231--240",
-    abstract = "We report on a comparative style analysis of hyperpartisan (extremely one-sided) news and fake news. A corpus of 1,627 articles from 9 political publishers, three each from the mainstream, the hyperpartisan left, and the hyperpartisan right, have been fact-checked by professional journalists at BuzzFeed: 97{\%} of the 299 fake news articles identified are also hyperpartisan. We show how a style analysis can distinguish hyperpartisan news from the mainstream (F1 = 0.78), and satire from both (F1 = 0.81). But stylometry is no silver bullet as style-based fake news detection does not work (F1 = 0.46). We further reveal that left-wing and right-wing news share significantly more stylistic similarities than either does with the mainstream. This result is robust: it has been confirmed by three different modeling approaches, one of which employs Unmasking in a novel way. Applications of our results include partisanship detection and pre-screening for semi-automatic fake news detection."
-}
-
-@inproceedings{rothermel-etal-2024-infact,
-    title = "{I}n{F}act: A Strong Baseline for Automated Fact-Checking",
-    author = "Rothermel, Mark  and
-      Braun, Tobias  and
-      Rohrbach, Marcus  and
-      Rohrbach, Anna",
-    editor = "Schlichtkrull, Michael  and
-      Chen, Yulong  and
-      Whitehouse, Chenxi  and
-      Deng, Zhenyun  and
-      Akhtar, Mubashara  and
-      Aly, Rami  and
-      Guo, Zhijiang  and
-      Christodoulopoulos, Christos  and
-      Cocarascu, Oana  and
-      Mittal, Arpit  and
-      Thorne, James  and
-      Vlachos, Andreas",
-    booktitle = "Proceedings of the Seventh Fact Extraction and {VER}ification Workshop ({FEVER})",
-    month = nov,
-    year = "2024",
-    address = "Miami, Florida, USA",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/2024.fever-1.12/",
-    doi = "10.18653/v1/2024.fever-1.12",
-    pages = "108--112",
-    abstract = "The spread of disinformation poses a global threat to democratic societies, necessitating robust and scalable Automated Fact-Checking (AFC) systems. The AVeriTeC Shared Task Challenge 2024 offers a realistic benchmark for text-based fact-checking methods. This paper presents Information-Retrieving Fact-Checker (InFact), an LLM-based approach that breaks down the task of claim verification into a 6-stage process, including evidence retrieval. When using GPT-4o as the backbone, InFact achieves an AVeriTeC score of 63{\%} on the test set, outperforming all other 20 teams competing in the challenge, and establishing a new strong baseline for future text-only AFC systems. Qualitative analysis of mislabeled instances reveals that InFact often yields a more accurate conclusion than AVeriTeC{'}s human-annotated ground truth."
+  title     = {{S}em{E}val-2020 Task 11: Detection of Propaganda Techniques in News Articles},
+  author    = {Da San Martino, Giovanni  and
+               Barr{\'o}n-Cede{\~n}o, Alberto  and
+               Wachsmuth, Henning  and
+               Petrov, Rostislav  and
+               Nakov, Preslav},
+  editor    = {Herbelot, Aurelie  and
+               Zhu, Xiaodan  and
+               Palmer, Alexis  and
+               Schneider, Nathan  and
+               May, Jonathan  and
+               Shutova, Ekaterina},
+  booktitle = {Proceedings of the Fourteenth Workshop on Semantic Evaluation},
+  month     = dec,
+  year      = {2020},
+  address   = {Barcelona (online)},
+  publisher = {International Committee for Computational Linguistics},
+  url       = {https://aclanthology.org/2020.semeval-1.186/},
+  doi       = {10.18653/v1/2020.semeval-1.186},
+  pages     = {1377--1414},
+  abstract  = {We present the results and the main findings of SemEval-2020 Task 11 on Detection of Propaganda Techniques in News Articles. The task featured two subtasks. Subtask SI is about Span Identification: given a plain-text document, spot the specific text fragments containing propaganda. Subtask TC is about Technique Classification: given a specific text fragment, in the context of a full document, determine the propaganda technique it uses, choosing from an inventory of 14 possible propaganda techniques. The task attracted a large number of participants: 250 teams signed up to participate and 44 made a submission on the test set. In this paper, we present the task, analyze the results, and discuss the system submissions and the methods they used. For both subtasks, the best systems used pre-trained Transformers and ensembles.}
 }
 
 @inproceedings{exfakt2019,
-author = {Gad-Elrab, Mohamed H. and Stepanova, Daria and Urbani, Jacopo and Weikum, Gerhard},
-title = {ExFaKT: A Framework for Explaining Facts over Knowledge Graphs and Text},
-year = {2019},
-isbn = {9781450359405},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3289600.3290996},
-doi = {10.1145/3289600.3290996},
-abstract = {Fact-checking is a crucial task for accurately populating, updating and curating knowledge graphs. Manually validating candidate facts is time-consuming. Prior work on automating this task focuses on estimating truthfulness using numerical scores which are not human-interpretable. Others extract explicit mentions of the candidate fact in the text as an evidence for the candidate fact, which can be hard to directly spot. In our work, we introduce ExFaKT, a framework focused on generating human-comprehensible explanations for candidate facts. ExFaKT uses background knowledge encoded in the form of Horn clauses to rewrite the fact in question into a set of other easier-to-spot facts. The final output of our framework is a set of semantic traces for the candidate fact from both text and knowledge graphs. The experiments demonstrate that our rewritings significantly increase the recall of fact-spotting while preserving high precision. Moreover, we show that the explanations effectively help humans to perform fact-checking and can also be exploited for automating this task.},
-booktitle = {Proceedings of the Twelfth ACM International Conference on Web Search and Data Mining},
-pages = {87–95},
-numpages = {9},
-keywords = {reasoning, knowledge graph, fact-checking, explainable evidence},
-location = {Melbourne VIC, Australia},
-series = {WSDM '19}
+  author    = {Gad-Elrab, Mohamed H. and Stepanova, Daria and Urbani, Jacopo and Weikum, Gerhard},
+  title     = {ExFaKT: A Framework for Explaining Facts over Knowledge Graphs and Text},
+  year      = {2019},
+  isbn      = {9781450359405},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/3289600.3290996},
+  doi       = {10.1145/3289600.3290996},
+  abstract  = {Fact-checking is a crucial task for accurately populating, updating and curating knowledge graphs. Manually validating candidate facts is time-consuming. Prior work on automating this task focuses on estimating truthfulness using numerical scores which are not human-interpretable. Others extract explicit mentions of the candidate fact in the text as an evidence for the candidate fact, which can be hard to directly spot. In our work, we introduce ExFaKT, a framework focused on generating human-comprehensible explanations for candidate facts. ExFaKT uses background knowledge encoded in the form of Horn clauses to rewrite the fact in question into a set of other easier-to-spot facts. The final output of our framework is a set of semantic traces for the candidate fact from both text and knowledge graphs. The experiments demonstrate that our rewritings significantly increase the recall of fact-spotting while preserving high precision. Moreover, we show that the explanations effectively help humans to perform fact-checking and can also be exploited for automating this task.},
+  booktitle = {Proceedings of the Twelfth ACM International Conference on Web Search and Data Mining},
+  pages     = {87–95},
+  numpages  = {9},
+  keywords  = {reasoning, knowledge graph, fact-checking, explainable evidence},
+  location  = {Melbourne VIC, Australia},
+  series    = {WSDM '19}
+}
+
+@article{Guo2022,
+  author   = {Guo, Zhijiang and Schlichtkrull, Michael and Vlachos, Andreas},
+  title    = {A Survey on Automated Fact-Checking},
+  journal  = {Transactions of the Association for Computational Linguistics},
+  volume   = {10},
+  pages    = {178-206},
+  year     = {2022},
+  month    = {02},
+  abstract = {Fact-checking has become increasingly important due to the speed with which both
+              information and misinformation can spread in the modern media ecosystem.
+              Therefore, researchers have been exploring how fact-checking can be automated,
+              using techniques based on natural language processing, machine learning,
+              knowledge representation, and databases to automatically predict the veracity of
+              claims. In this paper, we survey automated fact-checking stemming from natural
+              language processing, and discuss its connections to related tasks and
+              disciplines. In this process, we present an overview of existing datasets and
+              models, aiming to unify the various definitions given and identify common
+              concepts. Finally, we highlight challenges for future research.},
+  issn     = {2307-387X},
+  doi      = {10.1162/tacl_a_00454},
+  url      = {https://doi.org/10.1162/tacl_a_00454},
+  eprint   = {https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00454/1987018/tacl_a_00454.pdf}
+}
+
+@article{GUO2022,
+  author            = {Guo, Zhijiang and Schlichtkrull, Michael and Vlachos, Andreas},
+  title             = {A Survey on Automated Fact-Checking},
+  year              = {2022},
+  journal           = {Transactions of the Association for Computational Linguistics},
+  volume            = {10},
+  pages             = {178 - 206},
+  doi               = {10.1162/tacl_a_00454},
+  url               = {https://www.scopus.com/pages/publications/85124988646?origin=resultslist},
+  type              = {Article},
+  publication_stage = {Final},
+  source            = {Scopus},
+  note              = {Cited by: 688; All Open Access; Gold Open Access; Green Open Access}
+}
+
+@article{HILLIGOSS20081467,
+  title    = {Developing a unifying framework of credibility assessment: Construct, heuristics, and interaction in context},
+  journal  = {Information Processing \& Management},
+  volume   = {44},
+  number   = {4},
+  pages    = {1467-1484},
+  year     = {2008},
+  issn     = {0306-4573},
+  doi      = {https://doi.org/10.1016/j.ipm.2007.10.001},
+  url      = {https://www.sciencedirect.com/science/article/pii/S0306457307002038},
+  author   = {Brian Hilligoss and Soo Young Rieh},
+  keywords = {Information credibility, Credibility assessment, Information seeking behavior},
+  abstract = {This article presents a unifying framework of credibility assessment in which credibility is characterized across a variety of media and resources with respect to diverse information seeking goals and tasks. The initial data were collected through information-activity diaries over a 10-day period from 24 undergraduate students at three different colleges. Based on 245 information seeking activities from the diaries, the authors conducted individual interviews with participants and analyzed the transcripts using a grounded theory analysis. Three distinct levels of credibility judgments emerged: construct, heuristics, and interaction. The construct level pertains to how a person constructs, conceptualizes, or defines credibility. The heuristics level involves general rules of thumb used to make judgments of credibility applicable to a variety of situations. Finally, the interaction level refers to credibility judgments based on content, peripheral source cues, and peripheral information object cues. In addition, context emerged as the social, relational and dynamic frames surrounding the information seeker and providing boundaries of credibility judgments. The implications of the framework in terms of its theoretical contribution to credibility research and practices are discussed.}
 }
 
 @inproceedings{popat-etal-2018-declare,
-    title = "{D}e{C}lar{E}: Debunking Fake News and False Claims using Evidence-Aware Deep Learning",
-    author = "Popat, Kashyap  and
-      Mukherjee, Subhabrata  and
-      Yates, Andrew  and
-      Weikum, Gerhard",
-    editor = "Riloff, Ellen  and
-      Chiang, David  and
-      Hockenmaier, Julia  and
-      Tsujii, Jun{'}ichi",
-    booktitle = "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
-    month = oct # "-" # nov,
-    year = "2018",
-    address = "Brussels, Belgium",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/D18-1003/",
-    doi = "10.18653/v1/D18-1003",
-    pages = "22--32",
-    abstract = "Misinformation such as fake news is one of the big challenges of our society. Research on automated fact-checking has proposed methods based on supervised learning, but these approaches do not consider external evidence apart from labeled training instances. Recent approaches counter this deficit by considering external sources related to a claim. However, these methods require substantial feature modeling and rich lexicons. This paper overcomes these limitations of prior work with an end-to-end model for evidence-aware credibility assessment of arbitrary textual claims, without any human intervention. It presents a neural network model that judiciously aggregates signals from external evidence articles, the language of these articles and the trustworthiness of their sources. It also derives informative features for generating user-comprehensible explanations that makes the neural network predictions transparent to the end-user. Experiments with four datasets and ablation studies show the strength of our method."
+  title     = {{D}e{C}lar{E}: Debunking Fake News and False Claims using Evidence-Aware Deep Learning},
+  author    = {Popat, Kashyap  and
+               Mukherjee, Subhabrata  and
+               Yates, Andrew  and
+               Weikum, Gerhard},
+  editor    = {Riloff, Ellen  and
+               Chiang, David  and
+               Hockenmaier, Julia  and
+               Tsujii, Jun{'}ichi},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing},
+  month     = oct # {-} # nov,
+  year      = {2018},
+  address   = {Brussels, Belgium},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/D18-1003/},
+  doi       = {10.18653/v1/D18-1003},
+  pages     = {22--32},
+  abstract  = {Misinformation such as fake news is one of the big challenges of our society. Research on automated fact-checking has proposed methods based on supervised learning, but these approaches do not consider external evidence apart from labeled training instances. Recent approaches counter this deficit by considering external sources related to a claim. However, these methods require substantial feature modeling and rich lexicons. This paper overcomes these limitations of prior work with an end-to-end model for evidence-aware credibility assessment of arbitrary textual claims, without any human intervention. It presents a neural network model that judiciously aggregates signals from external evidence articles, the language of these articles and the trustworthiness of their sources. It also derives informative features for generating user-comprehensible explanations that makes the neural network predictions transparent to the end-user. Experiments with four datasets and ablation studies show the strength of our method.}
+}
+
+@inproceedings{potthast-etal-2018-stylometric,
+  title     = {A Stylometric Inquiry into Hyperpartisan and Fake News},
+  author    = {Potthast, Martin  and
+               Kiesel, Johannes  and
+               Reinartz, Kevin  and
+               Bevendorff, Janek  and
+               Stein, Benno},
+  editor    = {Gurevych, Iryna  and
+               Miyao, Yusuke},
+  booktitle = {Proceedings of the 56th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)},
+  month     = jul,
+  year      = {2018},
+  address   = {Melbourne, Australia},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/P18-1022/},
+  doi       = {10.18653/v1/P18-1022},
+  pages     = {231--240},
+  abstract  = {We report on a comparative style analysis of hyperpartisan (extremely one-sided) news and fake news. A corpus of 1,627 articles from 9 political publishers, three each from the mainstream, the hyperpartisan left, and the hyperpartisan right, have been fact-checked by professional journalists at BuzzFeed: 97{\%} of the 299 fake news articles identified are also hyperpartisan. We show how a style analysis can distinguish hyperpartisan news from the mainstream (F1 = 0.78), and satire from both (F1 = 0.81). But stylometry is no silver bullet as style-based fake news detection does not work (F1 = 0.46). We further reveal that left-wing and right-wing news share significantly more stylistic similarities than either does with the mainstream. This result is robust: it has been confirmed by three different modeling approaches, one of which employs Unmasking in a novel way. Applications of our results include partisanship detection and pre-screening for semi-automatic fake news detection.}
+}
+
+@inproceedings{rothermel-etal-2024-infact,
+  title     = {{I}n{F}act: A Strong Baseline for Automated Fact-Checking},
+  author    = {Rothermel, Mark  and
+               Braun, Tobias  and
+               Rohrbach, Marcus  and
+               Rohrbach, Anna},
+  editor    = {Schlichtkrull, Michael  and
+               Chen, Yulong  and
+               Whitehouse, Chenxi  and
+               Deng, Zhenyun  and
+               Akhtar, Mubashara  and
+               Aly, Rami  and
+               Guo, Zhijiang  and
+               Christodoulopoulos, Christos  and
+               Cocarascu, Oana  and
+               Mittal, Arpit  and
+               Thorne, James  and
+               Vlachos, Andreas},
+  booktitle = {Proceedings of the Seventh Fact Extraction and {VER}ification Workshop ({FEVER})},
+  month     = nov,
+  year      = {2024},
+  address   = {Miami, Florida, USA},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2024.fever-1.12/},
+  doi       = {10.18653/v1/2024.fever-1.12},
+  pages     = {108--112},
+  abstract  = {The spread of disinformation poses a global threat to democratic societies, necessitating robust and scalable Automated Fact-Checking (AFC) systems. The AVeriTeC Shared Task Challenge 2024 offers a realistic benchmark for text-based fact-checking methods. This paper presents Information-Retrieving Fact-Checker (InFact), an LLM-based approach that breaks down the task of claim verification into a 6-stage process, including evidence retrieval. When using GPT-4o as the backbone, InFact achieves an AVeriTeC score of 63{\%} on the test set, outperforming all other 20 teams competing in the challenge, and establishing a new strong baseline for future text-only AFC systems. Qualitative analysis of mislabeled instances reveals that InFact often yields a more accurate conclusion than AVeriTeC{'}s human-annotated ground truth.}
+}
+
+@article{Shuster2020,
+  author   = {Schuster, Tal and Schuster, Roei and Shah, Darsh
+              J. and Barzilay, Regina},
+  title    = {The Limitations of Stylometry for Detecting Machine-Generated Fake
+              News},
+  journal  = {Computational Linguistics},
+  volume   = {46},
+  number   = {2},
+  pages    = {499-510},
+  year     = {2020},
+  month    = {06},
+  abstract = {Recent developments in neural language models (LMs) have raised concerns about
+              their potential misuse for automatically spreading misinformation. In light of
+              these concerns, several studies have proposed to detect machine-generated fake
+              news by capturing their stylistic differences from human-written text. These
+              approaches, broadly termed stylometry, have found success in source attribution
+              and misinformation detection in human-written texts. However, in this work, we
+              show that stylometry is limited against machine-generated misinformation.
+              Whereas humans speak differently when trying to deceive, LMs generate
+              stylistically consistent text, regardless of underlying motive. Thus, though
+              stylometry can successfully prevent impersonation by identifying text
+              provenance, it fails to distinguish legitimate LM applications from those that
+              introduce false information. We create two benchmarks demonstrating the
+              stylistic similarity between malicious and legitimate uses of LMs, utilized in
+              auto-completion and editing-assistance settings.1 Our findings highlight the need for non-stylometry
+              approaches in detecting machine-generated misinformation, and open up the
+              discussion on the desired evaluation benchmarks.},
+  issn     = {0891-2017},
+  doi      = {10.1162/coli_a_00380},
+  url      = {https://doi.org/10.1162/coli_a_00380},
+  eprint   = {https://direct.mit.edu/coli/article-pdf/46/2/499/1847559/coli_a_00380.pdf}
+}
+
+@misc{sigma360AMS,
+  title        = {Sigma360 official web page},
+  author       = {Sigma Ratings, Inc.},
+  howpublished = {\url{https://www.sigma360.com/solutions/adverse-media-screening/}},
+  note         = {Accessed: 2026-12-14}
+}
+
+@techreport{WOLFSBERG2022,
+  title       = {The Wolfsberg Group Frequently Asked Questions (FAQs) on Negative News Screening},
+  year        = {2022},
+  month       = {may},
+  url         = {https://wolfsberg-group.org/news/publication-of-the-negative-news-screening-faqs},
+  institution = {The Wolfsberg Group},
+  type        = {Guidance document}
 }
 
 @article{WU2027105085,
-title = {OPEND: An open-domain evidence-driven fake news detection framework based on LLMs},
-journal = {Information Processing \& Management},
-volume = {64},
-number = {1, Part B},
-pages = {105085},
-year = {2027},
-issn = {0306-4573},
-doi = {https://doi.org/10.1016/j.ipm.2026.105085},
-url = {https://www.sciencedirect.com/science/article/pii/S0306457326004759},
-author = {Peng Wu and Heng Zhang and Zechen Guo and Xiaoliang Liu and Yunlong Wang and Li Pan},
-keywords = {Fake news detection, Evidence retrieval, Large language model},
-abstract = {External evidence is crucial for judging news authenticity. Most existing evidence-driven methods retrieve evidence from closed-domain sources like Wikipedia, and assume that the evidence sources are credible and the retrieved multiple pieces of evidence will not have any inconsistencies. However, due to the diverse topic and real-time nature of news, closed-domain sources may lack necessary evidence. Therefore, we propose an open-domain evidence-driven fake news detection model, called OPEND, which retrieves evidence from open domain Internet instead of closed-domain sources. Open-domain environment brings several challenges, such as noise and redundancy in retrieved content, evidence credibility issues, and diverse or even opposing stance issues. To address these challenges, OPEND comprises three modules, i.e., evidence retrieval and refinement, evidence credibility-aware reasoning, and stance confidence-aware judgment. Specifically, it retrieves related documents from the Internet and designs a two-stage refinement process to identify high-quality evidence. Then it uses LLMs to analyze the evidence credibility, and summarizes the rationales for authenticity judgment from multiple perspectives and opposing stances. Finally, recognizing that the summarized inconsistent or even opposing rationales can hinder LLM’s direct judgment of veracity, it designs a stance confidence-aware judgment module to assess the authenticity of news. The OPEND is compared with 8 baselines (5 SLM-based, 1 LLM-based, 2 hybrid methods combining SLM and LLM) on PolitiFact and Snopes datasets. The PolitiFact contains 1867 true news and 1701 fake news, while Snopes contains 1164 true news and 3177 fake news. Results show OPEND outperforms all baselines across all metrics: compared to the best baseline on PolitiFact, it improves F1-Macro by 3.9\% and F1-Micro by 3.7\%; on Snopes, it boosts F1-Macro by 3.1\% and F1-Micro by 2.1\%. OPEND also provides interpretable judgment justifications via LLM-summarized rationales.}
+  title    = {OPEND: An open-domain evidence-driven fake news detection framework based on LLMs},
+  journal  = {Information Processing \& Management},
+  volume   = {64},
+  number   = {1, Part B},
+  pages    = {105085},
+  year     = {2027},
+  issn     = {0306-4573},
+  doi      = {https://doi.org/10.1016/j.ipm.2026.105085},
+  url      = {https://www.sciencedirect.com/science/article/pii/S0306457326004759},
+  author   = {Peng Wu and Heng Zhang and Zechen Guo and Xiaoliang Liu and Yunlong Wang and Li Pan},
+  keywords = {Fake news detection, Evidence retrieval, Large language model},
+  abstract = {External evidence is crucial for judging news authenticity. Most existing evidence-driven methods retrieve evidence from closed-domain sources like Wikipedia, and assume that the evidence sources are credible and the retrieved multiple pieces of evidence will not have any inconsistencies. However, due to the diverse topic and real-time nature of news, closed-domain sources may lack necessary evidence. Therefore, we propose an open-domain evidence-driven fake news detection model, called OPEND, which retrieves evidence from open domain Internet instead of closed-domain sources. Open-domain environment brings several challenges, such as noise and redundancy in retrieved content, evidence credibility issues, and diverse or even opposing stance issues. To address these challenges, OPEND comprises three modules, i.e., evidence retrieval and refinement, evidence credibility-aware reasoning, and stance confidence-aware judgment. Specifically, it retrieves related documents from the Internet and designs a two-stage refinement process to identify high-quality evidence. Then it uses LLMs to analyze the evidence credibility, and summarizes the rationales for authenticity judgment from multiple perspectives and opposing stances. Finally, recognizing that the summarized inconsistent or even opposing rationales can hinder LLM’s direct judgment of veracity, it designs a stance confidence-aware judgment module to assess the authenticity of news. The OPEND is compared with 8 baselines (5 SLM-based, 1 LLM-based, 2 hybrid methods combining SLM and LLM) on PolitiFact and Snopes datasets. The PolitiFact contains 1867 true news and 1701 fake news, while Snopes contains 1164 true news and 3177 fake news. Results show OPEND outperforms all baselines across all metrics: compared to the best baseline on PolitiFact, it improves F1-Macro by 3.9\% and F1-Micro by 3.7\%; on Snopes, it boosts F1-Macro by 3.1\% and F1-Micro by 2.1\%. OPEND also provides interpretable judgment justifications via LLM-summarized rationales.}
+}
+
+@article{ZHOU2020,
+  author     = {Zhou, Xinyi and Zafarani, Reza},
+  title      = {A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities},
+  year       = {2020},
+  issue_date = {September 2021},
+  publisher  = {Association for Computing Machinery},
+  address    = {New York, NY, USA},
+  volume     = {53},
+  number     = {5},
+  issn       = {0360-0300},
+  url        = {https://doi.org/10.1145/3395046},
+  doi        = {10.1145/3395046},
+  abstract   = {The explosive growth in fake news and its erosion to democracy, justice, and public trust has increased the demand for fake news detection and intervention. This survey reviews and evaluates methods that can detect fake news from four perspectives: the false knowledge it carries, its writing style, its propagation patterns, and the credibility of its source. The survey also highlights some potential research tasks based on the review. In particular, we identify and detail related fundamental theories across various disciplines to encourage interdisciplinary research on fake news. It is our hope that this survey can facilitate collaborative efforts among experts in computer and information sciences, social sciences, political science, and journalism to research fake news, where such efforts can lead to fake news detection that is not only efficient but, more importantly, explainable.},
+  journal    = {ACM Comput. Surv.},
+  month      = sep,
+  articleno  = {109},
+  numpages   = {40},
+  keywords   = {social media, news verification, misinformation, knowledge graph, information credibility, fact-checking, disinformation, deception detection, Fake news}
 }

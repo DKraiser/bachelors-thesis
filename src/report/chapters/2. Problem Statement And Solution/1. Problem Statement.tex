@@ -1,6 +1,8 @@
+% !TeX root = ../../main.tex
+
 \documentclass[../../main.tex]{subfiles}
-\input{../../constants}
-\addbibresource{../../references.bib}
+\input{../../constants.tex}
+\addbibresource{../../references.tex}
 
 \begin{document}
 
@@ -9,8 +11,25 @@
 % Students should demonstrate problem understanding in all its complexity and 
 % outline it in a simple and concise manner. To this end, students should select 
 % and apply modern computational analytical tools and techniques.
-% Maximum: 1-1.5 page
+% Range: 1-1.5 page
 
-[Describe the specific problem you are addressing in all its complexity but in a simple and concise manner. Include the computational analytical tools and techniques you will use to analyze and solve the problem.]
+In adverse media screening, reliable information is needed to make sound decisions that produce benefits and avoid harm. When decisions rely on false, misleading, or insufficiently verified information, they can lead to financial, reputational, and regulatory losses. Some claims in media publications cannot be verified conclusively using existing knowledge. Even when the facts are correct, a publication can present them subjectively or selectively to shape how readers perceive the subject. Thoroughly reviewing publications and their sources by hand takes considerable time and staff effort. 
 
+Credibility has several dimensions and depends on context \cite{HILLIGOSS20081467}. Checking factual claims addresses one part of the assessment. This thesis proposes four complementary dimensions for assessing media credibility. 
+
+\begin{enumerate} 
+
+    \item Knowledge-based analysis identifies factual claims and checks them against available evidence. Each claim is classified as supported, refuted, or unverified. 
+
+    \item Style-based analysis uses quantitative and qualitative methods to examine textual complexity, ambiguity, and subjectivity. It also looks for signs of manipulation, propaganda, and synthetically generated content \cite{ZHOU2020}. 
+
+    \item Metadata-based analysis considers the publisher's reputation and the publication date. It also checks whether the content falls within the publisher's area of specialization. 
+
+    \item Reference-based analysis checks whether a publication cites sources, whether those sources can be verified, and how credible they are \cite{GUO2022}. 
+
+\end{enumerate} 
+
+The proposed approach will combine natural language processing, machine learning, and heuristic rules. Experiments will test how reliably factual claims can be verified using two approaches, one based on predefined knowledge bases and the other on unrestricted retrieval of evidence from the web. Estimates of publisher credibility will draw on available annotated datasets and a historical analysis of publishers. That analysis will examine their publications, relationships with other media sources, ownership, and reputation. 
+
+The thesis will produce a prototype that automatically processes previously collected media publications and assesses credibility at the publication and publisher levels. The prototype will report numerical scores for individual credibility indicators, aggregate credibility scores, and textual explanations where relevant. Its effectiveness will be evaluated using selected benchmark datasets such as FakeNewsNet and LIAR. The prototype will be designed for later integration into the Carbonara project. Its role there will be limited to assessing media credibility to help users make informed decisions about particular business relationships.
 \end{document}
